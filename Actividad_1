@@ -1,0 +1,146 @@
+**Semana 01 - Introducción al Paradigma Orientado a Objetos**
+
+**Contexto del Dominio**
+
+**Tipo de Negocio:** Panadería y Repostería  
+
+**Nombre Comercial:** Pan Dorado  
+
+**Ubicación:** Bogotá, Soacha  
+
+**Especialidad:** Pan artesanal, repostería, pasteles, desayunos
+
+**Actividad 1: Identificación de Objetos (Ejercicio 01)**
+
+**Objeto 1: Empleado**
+
+**¿Qué es?:** Persona que realiza funciones dentro de la panadería, como
+hornear, atender o administrar.
+
+**Características:**
+
+-   nombre
+
+-   identificación
+
+-   cargo
+
+-   salario
+
+-   horario
+
+**Comportamientos:**
+
+-   registrar asistencia()
+
+-   preparar pedido()
+
+-   atender cliente()
+
+-   calcular salario()
+
+**Objeto 2: Cliente**
+
+**¿Qué es?:** Persona que compra productos o solicita servicios en la
+panadería.
+
+**Características:**
+
+-   nombre
+
+-   número de contacto
+
+-   dirección
+
+-   tipo de cliente (frecuente, nuevo, mayorista)
+
+**Comportamientos:**
+
+-   realizar pedido()
+
+-   pagar compra()
+
+-   solicitar domicilio()
+
+-   dejar opinión()
+
+**Objeto 3: Producto**
+
+**¿Qué es?:** Artículo elaborado para la venta, como panes, tortas o
+postres.
+
+**Características:**
+
+-   código
+
+-   nombre
+
+-   categoría (pan, pastel, postre, desayuno)
+
+-   precio
+
+-   fecha de elaboración
+
+-   cantidad disponible
+
+**Comportamientos:**
+
+-   registrar producto()
+
+-   actualizar stock()
+
+-   calcular precio()
+
+-   verificar frescura()
+
+**Objeto 4: Pedido**
+
+**¿Qué es?:** Solicitud de uno o varios productos por parte de un
+cliente.
+
+**Características:**
+
+-   número de pedido
+
+-   fecha
+
+-   lista de productos
+
+-   total a pagar
+
+-   estado (en preparación, entregado, cancelado)
+
+**Comportamientos:**
+
+-   agregar producto()
+
+-   calcular total()
+
+-   actualizar estado()
+
+-   generar factura()
+
+**Objeto 5: Horno**
+
+**¿Qué es?:** Máquina utilizada para hornear los productos de panadería
+y repostería.
+
+**Características:**
+
+-   código
+
+-   capacidad
+
+-   temperatura actual
+
+-   estado (encendido/apagado)
+
+**Comportamientos:**
+
+-   encender()
+
+-   apagar()
+
+-   ajustar temperatura()
+
+-   hornear producto()
